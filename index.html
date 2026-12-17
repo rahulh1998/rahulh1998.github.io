@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Rahul Hirondi · AI Engineer</title>
-<meta name="description" content="Rahul Hirondi, Data Scientist and AI Engineer at Jet2. LLM agents, RAG, prompt engineering and real-time ML on AWS and Snowflake.">
+<meta name="description" content="Rahul Hirondi, Data Scientist and AI Engineer at Jet2. Pricing ML with Double ML and price optimisation, LLM agents, RAG and real-time ML on AWS and Snowflake.">
 <meta property="og:title" content="Rahul Hirondi · AI Engineer">
 <meta property="og:description" content="LLM agents, RAG, prompt engineering and real-time ML on AWS and Snowflake.">
 <meta property="og:image" content="https://rahulh1998.github.io/img/rahul-hirondi.jpg">
@@ -331,8 +331,9 @@ footer a:hover { color: var(--navy-2); }
       <span class="pill-status"><span class="logo-chip">Jet2</span>Data Scientist · AI Engineer at Jet2 Travel Technologies</span>
       <h1>Hi, I'm Rahul.<br>I build <span class="grad">AI that ships.</span></h1>
       <p class="lede">
-        <strong>5+ years</strong> putting LLM agents, RAG systems and real-time machine learning into production on
-        <strong>AWS</strong> and <strong>Snowflake</strong>, with prompt engineering that keeps models accurate and measurable.
+        <strong>5.5+ years</strong> putting pricing models, LLM systems and real-time machine learning into production on
+        <strong>AWS</strong> and <strong>Snowflake</strong>. At Jet2 I build <strong>Double ML</strong> demand and price models,
+        price optimisation and LLM-based alerting that teams rely on every day.
       </p>
       <div class="cta">
         <a class="btn primary" href="Rahul_Hirondi_Resume.pdf" target="_blank" rel="noopener">
@@ -411,9 +412,9 @@ footer a:hover { color: var(--navy-2); }
       </article>
       <article class="cap">
         <span class="ic gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></span>
-        <h3>Machine and deep learning</h3>
-        <p>Fraud detection, anomaly detection, churn and forecasting with gradient boosting, neural networks and solid validation.</p>
-        <div class="chips"><span class="chip">XGBoost</span><span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip">scikit-learn</span><span class="chip">NLP</span></div>
+        <h3>Pricing and machine learning</h3>
+        <p>Demand and price modelling with Double ML, price optimisation and explainability, plus fraud, anomaly and churn models with solid validation.</p>
+        <div class="chips"><span class="chip">Double ML</span><span class="chip">Price optimisation</span><span class="chip">XGBoost</span><span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip">scikit-learn</span><span class="chip">NLP</span></div>
       </article>
       <article class="cap">
         <span class="ic lilac"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3.5"/></svg></span>
@@ -523,6 +524,10 @@ footer a:hover { color: var(--navy-2); }
         </div>
         <div class="job-body">
           <ul class="wins">
+            <li><b>IRIS: price and demand modelling.</b> Led the end-to-end build of <strong>Double Machine Learning (DML)</strong> models that predict passenger demand and price response for Holiday Package and Seat Only products, from data understanding, dataset creation and feature selection to model selection, training, tuning and inference.</li>
+            <li><b>Price optimisation and explainability.</b> Built the optimisation engine that turns DML price-sensitivity estimates into recommended prices per flight, moved it to an API-style per-flight JSON design on S3, added model explainability and validated results with the Revenue team.</li>
+            <li><b>First Lift: automated pricing.</b> Built an automated pricing solution that turns business pricing rules into production Python and SQL with config-driven fare decisions, delivering significant revenue gains for Jet2.</li>
+            <li><b>GenAI early-warning system.</b> Designed the full architecture of an LLM system in Snowflake Cortex that reads customer messages, detects disruptions near Jet2 Holidays locations using NER and POS tagging (spaCy, NLTK), groups them into events and writes hourly summaries.</li>
             <li><b>Real-time data engineering.</b> Built a high-throughput Snowflake pipeline (Tasks and Streams) that parses nested JSON from AWS WhatsApp transcripts, moving event detection from hourly batches to real-time streaming.</li>
             <li><b>Prompt engineering.</b> Designed and version-controlled system prompts in Snowflake Cortex using context injection, few-shot examples and chain-of-thought, reducing hallucinations when classifying unstructured chat data.</li>
             <li><b>Hybrid anomaly detection.</b> Combined statistical rules (z-scores, 98th percentile) with NLP (lemmatization, TF-IDF) to separate noise from real operational disruptions at <strong>98% precision</strong>.</li>
@@ -531,8 +536,8 @@ footer a:hover { color: var(--navy-2); }
           </ul>
           <div class="key-proj">
             <span class="eyebrow">Key project</span>
-            <h4>AI Pricing</h4>
-            <p>Contributed to Jet2's AI pricing project, building AI solutions for pricing in the travel business.</p>
+            <h4>IRIS pricing platform</h4>
+            <p>One reusable training and inference pipeline on AWS SageMaker Pipelines, Snowflake and S3 that serves both Holiday Package and Seat Only pricing: Double ML demand models, price optimisation and explainability, built in Python and SQL.</p>
           </div>
         </div>
       </article>
